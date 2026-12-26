@@ -5,5 +5,5 @@ Sauim (Pied Tamarin) call detector using YOLO on spectrograms
 </p>
 
 <p align="center">
-  <img src="figs/sauimbox.png" width="700" alt="SauimBox">
+  <img src="method.png" width="700" alt="SauimBox">
 </p>
