@@ -1,0 +1,2 @@
+confidence_threshold,inference_confidence_floor,IoU_operational,TP,FP,FN,precision,recall,F1,AP50,mAP50-95,ground_truth_instances,final_detections_for_AP,audio,model,annotations,merged_groups,duplicate_links_accepted
+0.7,0.01,0.5,252,164,168,0.6057692307692307,0.6,0.6028708133971292,0.5776034063191184,0.21497572507740625,420,8959,/home/juan/Research/Codes/SauimBox/audio/Parque do Mindú/Mindu_S.bicolor_filtered.wav,/home/juan/Research/Codes/SauimBox/models/best.pt,/home/juan/Research/Codes/SauimBox/audio/Parque do Mindú/Mindu_S.bicolor_filtered.csv,931,6411

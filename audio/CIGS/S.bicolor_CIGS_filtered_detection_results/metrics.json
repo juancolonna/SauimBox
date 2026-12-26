@@ -1,0 +1,20 @@
+{
+  "confidence_threshold": 0.7,
+  "inference_confidence_floor": 0.01,
+  "IoU_operational": 0.5,
+  "TP": 210,
+  "FP": 20,
+  "FN": 23,
+  "precision": 0.9130434782608695,
+  "recall": 0.9012875536480687,
+  "F1": 0.9071274298056154,
+  "AP50": 0.9073032743626028,
+  "mAP50-95": 0.4745083711592894,
+  "ground_truth_instances": 233,
+  "final_detections_for_AP": 3029,
+  "audio": "/home/juan/Research/Codes/SauimBox/audio/CIGS/S.bicolor_CIGS_filtered.wav",
+  "model": "/home/juan/Research/Codes/SauimBox/models/best.pt",
+  "annotations": "/home/juan/Research/Codes/SauimBox/audio/CIGS/S.bicolor_CIGS_filtered.csv",
+  "merged_groups": 342,
+  "duplicate_links_accepted": 1887
+}
